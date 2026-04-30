@@ -1,0 +1,170 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #F0FFDF;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    line-height: 1.6;
+    text-align: center;
+}
+
+.container {
+    width: 90vw;
+    max-width: 1200px;
+    margin: 2vh auto;
+    background-color: white;
+}
+
+header, footer {
+    background-color: #A8DF8E;
+    color: white;
+    padding: 2%;
+}
+
+header h1 {
+    color: #FFD8DF;
+    font-size: calc(16px + 1.5vw);
+}
+
+header p {
+    font-size: calc(14px + 0.8vw);
+}
+
+
+#content-wrapper {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+}
+
+
+nav {
+    background-color: #FFAAB8;
+    padding: 2%;
+    width: 30%;
+    text-align: left;
+}
+
+nav ul {
+    padding-left: 0;
+    list-style: none;
+}
+
+nav li {
+    display: block;
+    margin: 5% 0;
+    padding: 3% 5%;
+    border-width: 2px;
+    border-style: solid;
+    border-color: #A8DF8E;
+    text-align: center;
+}
+
+nav a {
+    text-decoration: none;
+    color: #A8DF8E;
+    font-weight: bold;
+    font-size: calc(14px + 0.5vw);
+    display: block;
+}
+
+nav a:hover {
+    background-color: #A8DF8E;
+    color: #FFD8DF;
+}
+
+
+main {
+    background-color: #F0FFDF;
+    padding: 3%;
+    width: 70%;
+    min-height: 60vh;
+    text-align: left;
+}
+
+main h2 {
+    color: #A8DF8E;
+    border-bottom-width: 2px;
+    border-bottom-style: solid;
+    border-bottom-color: #FFAAB8;
+    padding-bottom: 1%;
+    margin-bottom: 2%;
+    font-size: calc(18px + 1vw);
+}
+
+main p {
+    background-color: white;
+    padding: 3%;
+    max-width: 100%;
+    margin: 2% 0;
+    border-left-width: 4px;
+    border-left-style: solid;
+    border-left-color: #FFAAB8;
+    text-align: left;
+    line-height: 1.8;
+    font-size: calc(14px + 0.5vw);
+}
+
+main a {
+    color: #A8DF8E;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+main a:hover {
+    text-decoration: underline;
+    color: #FFAAB8;
+}
+
+footer a {
+    color: #FFAAB8;
+    text-decoration: none;
+    font-size: calc(12px + 0.5vw);
+}
+
+footer a:hover {
+    color: #FFD8DF;
+}
+
+
+@media screen and (max-width: 750px) {
+    #content-wrapper {
+        flex-direction: column;
+    }
+
+    nav, main {
+        width: 100%;
+        text-align: center;
+    }
+
+    nav {
+        margin-bottom: 2%;
+    }
+
+    nav ul {
+        text-align: center;
+    }
+
+    nav li {
+        display: inline-block;
+        margin: 1% 2%;
+        padding: 1% 3%;
+    }
+
+    nav a {
+        display: inline;
+    }
+
+    main {
+        text-align: center;
+    }
+
+    main p {
+        text-align: left;
+        margin: 3% auto;
+        max-width: 90%;
+    }
+}

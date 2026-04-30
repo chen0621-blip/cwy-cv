@@ -1,0 +1,172 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #E8F5BD;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    line-height: 1.6;
+    text-align: center;
+}
+
+.container {
+    width: 90vw;
+    max-width: 1200px;
+    margin: 2vh auto;
+    background-color: white;
+}
+
+header, footer {
+    background-color: #84B179;
+    color: white;
+    padding: 2%;
+}
+
+header h1 {
+    color: #E8F5BD;
+    font-size: calc(16px + 1.5vw);
+}
+
+header p {
+    font-size: calc(14px + 0.8vw);
+}
+
+
+#content-wrapper {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+}
+
+
+nav {
+    background-color: #C7EABB;
+    padding: 2%;
+    width: 30%;
+    text-align: left;
+}
+
+nav ul {
+    padding-left: 0;
+    list-style: none;
+}
+
+nav li {
+    display: block;
+    margin: 5% 0;
+    padding: 3% 5%;
+    border-width: 2px;
+    border-style: solid;
+    border-color: #84B179;
+    text-align: center;
+}
+
+nav a {
+    text-decoration: none;
+    color: #84B179;
+    font-weight: bold;
+    font-size: calc(14px + 0.5vw);
+    display: block;
+}
+
+nav a:hover {
+    background-color: #84B179;
+    color: #E8F5BD;
+}
+
+
+main {
+    background-color: #E8F5BD;
+    padding: 3%;
+    width: 70%;
+    min-height: 60vh;
+    text-align: left;
+}
+
+main h2 {
+    color: #84B179;
+    border-bottom-width: 2px;
+    border-bottom-style: solid;
+    border-bottom-color: #A2CB8B;
+    padding-bottom: 1%;
+    margin-bottom: 2%;
+    font-size: calc(18px + 1vw);
+}
+
+main h3 {
+    color: #84B179;
+    font-size: calc(16px + 0.8vw);
+    margin: 2% 0 1% 0;
+}
+
+main p {
+    color: #4A4A4A;
+    font-size: calc(14px + 0.5vw);
+    margin: 1% 0;
+}
+
+.education-item {
+    background-color: white;
+    padding: 2%;
+    max-width: 100%;
+    margin: 2% 0;
+    border-left-width: 4px;
+    border-left-style: solid;
+    border-left-color: #84B179;
+    text-align: left;
+}
+
+footer p {
+    font-size: calc(12px + 0.5vw);
+}
+
+footer a {
+    color: #C7EABB;
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: white;
+}
+
+/* Media query for screens 750px or smaller */
+@media screen and (max-width: 750px) {
+    #content-wrapper {
+        flex-direction: column;
+    }
+
+    nav, main {
+        width: 100%;
+        text-align: center;
+    }
+
+    nav {
+        margin-bottom: 2%;
+    }
+
+    nav ul {
+        text-align: center;
+    }
+
+    nav li {
+        display: inline-block;
+        margin: 1% 2%;
+        padding: 1% 3%;
+    }
+
+    nav a {
+        display: inline;
+    }
+
+    main {
+        text-align: center;
+    }
+
+    .education-item {
+        text-align: left;
+        margin: 3% auto;
+        max-width: 90%;
+    }
+}
